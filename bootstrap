@@ -1,5 +1,0 @@
-cd /path/to/your-repository
-cp -R /path/to/another-folder bootstrap/
-git add bootstrap/another-folder
-git commit -m "Add css to bootstrap"
-git push
